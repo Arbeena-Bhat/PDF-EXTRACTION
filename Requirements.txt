@@ -1,0 +1,29 @@
+# ─── PDF Extraction Pipeline — Requirements ───────────────────────────────────
+# Install: pip install -r requirements.txt --break-system-packages
+
+# ── Core extraction ──────────────────────────────────────────────────────────
+docling>=2.0.0            # Primary extractor (text, headings, tables, raster charts)
+pymupdf>=1.23.0           # PyMuPDF — vector chart detection + rasterization
+pdfplumber>=0.11.0        # Secondary table extraction (complex/borderless tables)
+pypdf>=4.0.0              # PDF metadata, form fields, attachments
+
+# ── Image processing ──────────────────────────────────────────────────────────
+Pillow>=10.0.0            # Image manipulation for chart rasterization
+
+# ── OCR (for scanned PDFs) ───────────────────────────────────────────────────
+pytesseract>=0.3.10       # OCR wrapper (requires tesseract-ocr system package)
+# System: sudo apt install tesseract-ocr tesseract-ocr-eng
+
+# ── Vision providers (pick one or more) ──────────────────────────────────────
+google-generativeai>=0.8.0   # Gemini (set GEMINI_API_KEY)
+# groq>=0.9.0                  # Groq (set GROQ_API_KEY)
+# Ollama: no pip package — install from https://ollama.com, then: ollama pull llama3.2-vision
+
+# ── API server (optional) ────────────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# ── System dependencies (install via apt/brew) ────────────────────────────────
+# sudo apt install poppler-utils tesseract-ocr
+# poppler provides: pdfinfo, pdftotext, pdfimages, pdffonts, pdfdetach, pdftoppm

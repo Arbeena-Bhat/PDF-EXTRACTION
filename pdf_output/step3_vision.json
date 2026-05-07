@@ -1,0 +1,1487 @@
+{
+  "source": "step3_vision",
+  "provider_used": "auto",
+  "analyzed_count": 87,
+  "analyzed": [
+    {
+      "type": "vector_chart",
+      "index": 0,
+      "page": 3,
+      "img_path": "pdf_output\\charts\\page3_vchart0.png",
+      "bbox": [
+        35.3,
+        279.8,
+        540.7,
+        591.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 1,
+      "page": 6,
+      "img_path": "pdf_output\\charts\\page6_vchart1.png",
+      "bbox": [
+        35.3,
+        512.7,
+        540.6,
+        757.2
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 2,
+      "page": 7,
+      "img_path": "pdf_output\\charts\\page7_vchart2.png",
+      "bbox": [
+        35.3,
+        478.8,
+        540.6,
+        587.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 3,
+      "page": 8,
+      "img_path": "pdf_output\\charts\\page8_vchart3.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        217.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 4,
+      "page": 8,
+      "img_path": "pdf_output\\charts\\page8_vchart4.png",
+      "bbox": [
+        35.3,
+        416.8,
+        540.8,
+        708.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 5,
+      "page": 9,
+      "img_path": "pdf_output\\charts\\page9_vchart5.png",
+      "bbox": [
+        35.3,
+        356.8,
+        540.7,
+        506.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 6,
+      "page": 10,
+      "img_path": "pdf_output\\charts\\page10_vchart6.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        246.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 7,
+      "page": 10,
+      "img_path": "pdf_output\\charts\\page10_vchart7.png",
+      "bbox": [
+        33.8,
+        543.0,
+        539.3,
+        638.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 8,
+      "page": 11,
+      "img_path": "pdf_output\\charts\\page11_vchart8.png",
+      "bbox": [
+        35.3,
+        733.8,
+        540.7,
+        775.0
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 9,
+      "page": 12,
+      "img_path": "pdf_output\\charts\\page12_vchart9.png",
+      "bbox": [
+        35.3,
+        242.1,
+        546.3,
+        306.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 10,
+      "page": 12,
+      "img_path": "pdf_output\\charts\\page12_vchart10.png",
+      "bbox": [
+        35.3,
+        384.9,
+        540.7,
+        561.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 11,
+      "page": 13,
+      "img_path": "pdf_output\\charts\\page13_vchart11.png",
+      "bbox": [
+        35.3,
+        163.7,
+        540.7,
+        218.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 12,
+      "page": 14,
+      "img_path": "pdf_output\\charts\\page14_vchart12.png",
+      "bbox": [
+        33.8,
+        147.9,
+        539.1,
+        278.0
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 13,
+      "page": 16,
+      "img_path": "pdf_output\\charts\\page16_vchart13.png",
+      "bbox": [
+        35.3,
+        599.9,
+        540.7,
+        722.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 14,
+      "page": 17,
+      "img_path": "pdf_output\\charts\\page17_vchart14.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        698.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 15,
+      "page": 19,
+      "img_path": "pdf_output\\charts\\page19_vchart15.png",
+      "bbox": [
+        35.3,
+        142.1,
+        540.7,
+        427.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 16,
+      "page": 20,
+      "img_path": "pdf_output\\charts\\page20_vchart16.png",
+      "bbox": [
+        35.3,
+        126.7,
+        540.7,
+        344.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 17,
+      "page": 21,
+      "img_path": "pdf_output\\charts\\page21_vchart17.png",
+      "bbox": [
+        35.3,
+        126.7,
+        540.7,
+        696.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 18,
+      "page": 22,
+      "img_path": "pdf_output\\charts\\page22_vchart18.png",
+      "bbox": [
+        35.3,
+        126.7,
+        540.7,
+        574.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 19,
+      "page": 23,
+      "img_path": "pdf_output\\charts\\page23_vchart19.png",
+      "bbox": [
+        33.8,
+        126.7,
+        539.1,
+        418.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 20,
+      "page": 28,
+      "img_path": "pdf_output\\charts\\page28_vchart20.png",
+      "bbox": [
+        35.3,
+        478.8,
+        546.3,
+        604.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 21,
+      "page": 29,
+      "img_path": "pdf_output\\charts\\page29_vchart21.png",
+      "bbox": [
+        36.0,
+        628.8,
+        559.4,
+        735.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 22,
+      "page": 31,
+      "img_path": "pdf_output\\charts\\page31_vchart22.png",
+      "bbox": [
+        33.8,
+        465.3,
+        539.3,
+        687.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 23,
+      "page": 32,
+      "img_path": "pdf_output\\charts\\page32_vchart23.png",
+      "bbox": [
+        33.8,
+        289.6,
+        539.3,
+        497.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 24,
+      "page": 33,
+      "img_path": "pdf_output\\charts\\page33_vchart24.png",
+      "bbox": [
+        33.8,
+        276.8,
+        540.7,
+        636.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 25,
+      "page": 34,
+      "img_path": "pdf_output\\charts\\page34_vchart25.png",
+      "bbox": [
+        33.8,
+        62.5,
+        560.9,
+        758.0
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 26,
+      "page": 35,
+      "img_path": "pdf_output\\charts\\page35_vchart26.png",
+      "bbox": [
+        33.8,
+        62.5,
+        560.9,
+        305.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 27,
+      "page": 35,
+      "img_path": "pdf_output\\charts\\page35_vchart27.png",
+      "bbox": [
+        35.3,
+        381.4,
+        540.5,
+        488.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 28,
+      "page": 36,
+      "img_path": "pdf_output\\charts\\page36_vchart28.png",
+      "bbox": [
+        33.8,
+        126.7,
+        539.3,
+        276.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 29,
+      "page": 37,
+      "img_path": "pdf_output\\charts\\page37_vchart29.png",
+      "bbox": [
+        35.3,
+        125.7,
+        540.7,
+        765.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 30,
+      "page": 38,
+      "img_path": "pdf_output\\charts\\page38_vchart30.png",
+      "bbox": [
+        35.3,
+        183.7,
+        540.7,
+        279.0
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 31,
+      "page": 38,
+      "img_path": "pdf_output\\charts\\page38_vchart31.png",
+      "bbox": [
+        35.3,
+        518.2,
+        540.7,
+        785.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 32,
+      "page": 39,
+      "img_path": "pdf_output\\charts\\page39_vchart32.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        387.2
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 33,
+      "page": 39,
+      "img_path": "pdf_output\\charts\\page39_vchart33.png",
+      "bbox": [
+        35.3,
+        447.3,
+        540.7,
+        542.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 34,
+      "page": 39,
+      "img_path": "pdf_output\\charts\\page39_vchart34.png",
+      "bbox": [
+        35.3,
+        616.7,
+        540.7,
+        725.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 35,
+      "page": 40,
+      "img_path": "pdf_output\\charts\\page40_vchart35.png",
+      "bbox": [
+        35.3,
+        181.7,
+        540.7,
+        222.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 36,
+      "page": 40,
+      "img_path": "pdf_output\\charts\\page40_vchart36.png",
+      "bbox": [
+        35.3,
+        285.9,
+        540.6,
+        636.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 37,
+      "page": 41,
+      "img_path": "pdf_output\\charts\\page41_vchart37.png",
+      "bbox": [
+        35.3,
+        491.7,
+        540.7,
+        560.0
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 38,
+      "page": 41,
+      "img_path": "pdf_output\\charts\\page41_vchart38.png",
+      "bbox": [
+        36.0,
+        671.1,
+        535.7,
+        739.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 39,
+      "page": 42,
+      "img_path": "pdf_output\\charts\\page42_vchart39.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        190.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 40,
+      "page": 42,
+      "img_path": "pdf_output\\charts\\page42_vchart40.png",
+      "bbox": [
+        35.3,
+        258.7,
+        537.1,
+        340.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 41,
+      "page": 42,
+      "img_path": "pdf_output\\charts\\page42_vchart41.png",
+      "bbox": [
+        35.3,
+        418.5,
+        535.4,
+        459.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 42,
+      "page": 42,
+      "img_path": "pdf_output\\charts\\page42_vchart42.png",
+      "bbox": [
+        35.3,
+        523.8,
+        540.7,
+        727.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 43,
+      "page": 43,
+      "img_path": "pdf_output\\charts\\page43_vchart43.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        315.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 44,
+      "page": 43,
+      "img_path": "pdf_output\\charts\\page43_vchart44.png",
+      "bbox": [
+        35.3,
+        392.7,
+        538.3,
+        631.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 45,
+      "page": 44,
+      "img_path": "pdf_output\\charts\\page44_vchart45.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        560.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 46,
+      "page": 45,
+      "img_path": "pdf_output\\charts\\page45_vchart46.png",
+      "bbox": [
+        35.3,
+        125.7,
+        540.7,
+        234.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 47,
+      "page": 46,
+      "img_path": "pdf_output\\charts\\page46_vchart47.png",
+      "bbox": [
+        35.3,
+        523.8,
+        540.5,
+        564.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 48,
+      "page": 46,
+      "img_path": "pdf_output\\charts\\page46_vchart48.png",
+      "bbox": [
+        35.3,
+        690.9,
+        540.6,
+        718.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 49,
+      "page": 47,
+      "img_path": "pdf_output\\charts\\page47_vchart49.png",
+      "bbox": [
+        35.3,
+        163.7,
+        540.7,
+        429.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 50,
+      "page": 47,
+      "img_path": "pdf_output\\charts\\page47_vchart50.png",
+      "bbox": [
+        35.3,
+        520.6,
+        540.7,
+        769.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 51,
+      "page": 48,
+      "img_path": "pdf_output\\charts\\page48_vchart51.png",
+      "bbox": [
+        35.3,
+        191.7,
+        540.7,
+        357.8
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 52,
+      "page": 48,
+      "img_path": "pdf_output\\charts\\page48_vchart52.png",
+      "bbox": [
+        35.3,
+        493.9,
+        540.7,
+        778.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 53,
+      "page": 49,
+      "img_path": "pdf_output\\charts\\page49_vchart53.png",
+      "bbox": [
+        35.3,
+        323.5,
+        540.7,
+        596.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 54,
+      "page": 50,
+      "img_path": "pdf_output\\charts\\page50_vchart54.png",
+      "bbox": [
+        35.3,
+        279.0,
+        540.5,
+        436.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 55,
+      "page": 50,
+      "img_path": "pdf_output\\charts\\page50_vchart55.png",
+      "bbox": [
+        35.3,
+        574.3,
+        540.6,
+        683.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 56,
+      "page": 53,
+      "img_path": "pdf_output\\charts\\page53_vchart56.png",
+      "bbox": [
+        35.3,
+        560.7,
+        540.7,
+        737.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 57,
+      "page": 54,
+      "img_path": "pdf_output\\charts\\page54_vchart57.png",
+      "bbox": [
+        35.3,
+        147.9,
+        540.7,
+        285.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 58,
+      "page": 54,
+      "img_path": "pdf_output\\charts\\page54_vchart58.png",
+      "bbox": [
+        35.3,
+        374.8,
+        540.7,
+        512.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 59,
+      "page": 54,
+      "img_path": "pdf_output\\charts\\page54_vchart59.png",
+      "bbox": [
+        35.3,
+        650.6,
+        540.7,
+        691.8
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 60,
+      "page": 56,
+      "img_path": "pdf_output\\charts\\page56_vchart60.png",
+      "bbox": [
+        35.3,
+        463.8,
+        540.7,
+        694.7
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 61,
+      "page": 57,
+      "img_path": "pdf_output\\charts\\page57_vchart61.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        392.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 62,
+      "page": 57,
+      "img_path": "pdf_output\\charts\\page57_vchart62.png",
+      "bbox": [
+        35.3,
+        495.4,
+        540.7,
+        590.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 63,
+      "page": 58,
+      "img_path": "pdf_output\\charts\\page58_vchart63.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        576.2
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 64,
+      "page": 59,
+      "img_path": "pdf_output\\charts\\page59_vchart64.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        576.2
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 65,
+      "page": 59,
+      "img_path": "pdf_output\\charts\\page59_vchart65.png",
+      "bbox": [
+        35.3,
+        644.3,
+        540.7,
+        773.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 66,
+      "page": 60,
+      "img_path": "pdf_output\\charts\\page60_vchart66.png",
+      "bbox": [
+        35.3,
+        518.8,
+        540.6,
+        709.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 67,
+      "page": 61,
+      "img_path": "pdf_output\\charts\\page61_vchart67.png",
+      "bbox": [
+        33.8,
+        62.5,
+        560.9,
+        428.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 68,
+      "page": 61,
+      "img_path": "pdf_output\\charts\\page61_vchart68.png",
+      "bbox": [
+        33.8,
+        531.3,
+        539.3,
+        572.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 69,
+      "page": 62,
+      "img_path": "pdf_output\\charts\\page62_vchart69.png",
+      "bbox": [
+        35.3,
+        160.7,
+        540.7,
+        357.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 70,
+      "page": 63,
+      "img_path": "pdf_output\\charts\\page63_vchart70.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        533.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 71,
+      "page": 64,
+      "img_path": "pdf_output\\charts\\page64_vchart71.png",
+      "bbox": [
+        35.3,
+        139.8,
+        539.4,
+        228.6
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 72,
+      "page": 65,
+      "img_path": "pdf_output\\charts\\page65_vchart72.png",
+      "bbox": [
+        35.3,
+        597.1,
+        539.4,
+        715.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 73,
+      "page": 66,
+      "img_path": "pdf_output\\charts\\page66_vchart73.png",
+      "bbox": [
+        35.3,
+        156.7,
+        560.5,
+        474.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 74,
+      "page": 67,
+      "img_path": "pdf_output\\charts\\page67_vchart74.png",
+      "bbox": [
+        35.3,
+        202.0,
+        546.3,
+        347.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 75,
+      "page": 67,
+      "img_path": "pdf_output\\charts\\page67_vchart75.png",
+      "bbox": [
+        35.3,
+        468.2,
+        546.3,
+        699.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 76,
+      "page": 68,
+      "img_path": "pdf_output\\charts\\page68_vchart76.png",
+      "bbox": [
+        35.3,
+        212.1,
+        545.3,
+        424.9
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 77,
+      "page": 69,
+      "img_path": "pdf_output\\charts\\page69_vchart77.png",
+      "bbox": [
+        35.3,
+        148.8,
+        540.6,
+        613.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 78,
+      "page": 70,
+      "img_path": "pdf_output\\charts\\page70_vchart78.png",
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        561.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 79,
+      "page": 71,
+      "img_path": "pdf_output\\charts\\page71_vchart79.png",
+      "bbox": [
+        35.3,
+        333.2,
+        520.7,
+        763.8
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 80,
+      "page": 82,
+      "img_path": "pdf_output\\charts\\page82_vchart80.png",
+      "bbox": [
+        35.3,
+        134.7,
+        562.1,
+        297.8
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 81,
+      "page": 83,
+      "img_path": "pdf_output\\charts\\page83_vchart81.png",
+      "bbox": [
+        35.3,
+        128.7,
+        562.1,
+        576.1
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 82,
+      "page": 85,
+      "img_path": "pdf_output\\charts\\page85_vchart82.png",
+      "bbox": [
+        35.3,
+        194.2,
+        562.0,
+        703.8
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 83,
+      "page": 86,
+      "img_path": "pdf_output\\charts\\page86_vchart83.png",
+      "bbox": [
+        34.6,
+        53.4,
+        562.0,
+        589.5
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 84,
+      "page": 87,
+      "img_path": "pdf_output\\charts\\page87_vchart84.png",
+      "bbox": [
+        34.6,
+        53.4,
+        560.9,
+        476.0
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 85,
+      "page": 88,
+      "img_path": "pdf_output\\charts\\page88_vchart85.png",
+      "bbox": [
+        35.3,
+        136.6,
+        559.4,
+        311.3
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    },
+    {
+      "type": "vector_chart",
+      "index": 86,
+      "page": 92,
+      "img_path": "pdf_output\\charts\\page92_vchart86.png",
+      "bbox": [
+        35.3,
+        125.3,
+        563.4,
+        234.4
+      ],
+      "vision_result": {
+        "chart_type": "no_vision_provider",
+        "summary": "No vision provider configured. Set GEMINI_API_KEY or GROQ_API_KEY.",
+        "confidence": "low"
+      }
+    }
+  ],
+  "skipped": false
+}

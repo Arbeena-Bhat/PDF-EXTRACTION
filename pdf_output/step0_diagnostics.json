@@ -1,0 +1,24 @@
+{
+  "pdf_path": "E:\\pdf extraction\\DOCLING\\NYSE_2023.pdf",
+  "filename": "NYSE_2023.pdf",
+  "status": "ok",
+  "error": null,
+  "page_count": 96,
+  "file_size_kb": 2062.0,
+  "pdf_type": "text_native",
+  "text_coverage": 1.0,
+  "has_raster_images": true,
+  "has_vector_drawings": true,
+  "has_embedded_files": [],
+  "font_health": {
+    "status": "unknown",
+    "broken_fonts": []
+  },
+  "encryption": {
+    "encrypted": false,
+    "decryptable_empty_pwd": true
+  },
+  "recommended_strategy": "docling_hi_res",
+  "needs_ocr": false,
+  "needs_vector_chart_pass": true
+}

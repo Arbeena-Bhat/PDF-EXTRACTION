@@ -1,0 +1,1399 @@
+{
+  "source": "step2_vector_charts",
+  "chart_count": 87,
+  "charts": [
+    {
+      "index": 0,
+      "source": "vector",
+      "page": 3,
+      "bbox": [
+        35.3,
+        279.8,
+        540.7,
+        591.9
+      ],
+      "path_count": 298,
+      "color_count": 3,
+      "image_path": "page3_vchart0.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 1,
+      "source": "vector",
+      "page": 6,
+      "bbox": [
+        35.3,
+        512.7,
+        540.6,
+        757.2
+      ],
+      "path_count": 323,
+      "color_count": 3,
+      "image_path": "page6_vchart1.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 2,
+      "source": "vector",
+      "page": 7,
+      "bbox": [
+        35.3,
+        478.8,
+        540.6,
+        587.7
+      ],
+      "path_count": 145,
+      "color_count": 3,
+      "image_path": "page7_vchart2.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 3,
+      "source": "vector",
+      "page": 8,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        217.6
+      ],
+      "path_count": 146,
+      "color_count": 3,
+      "image_path": "page8_vchart3.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 4,
+      "source": "vector",
+      "page": 8,
+      "bbox": [
+        35.3,
+        416.8,
+        540.8,
+        708.9
+      ],
+      "path_count": 373,
+      "color_count": 3,
+      "image_path": "page8_vchart4.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 5,
+      "source": "vector",
+      "page": 9,
+      "bbox": [
+        35.3,
+        356.8,
+        540.7,
+        506.3
+      ],
+      "path_count": 126,
+      "color_count": 3,
+      "image_path": "page9_vchart5.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 6,
+      "source": "vector",
+      "page": 10,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        246.3
+      ],
+      "path_count": 127,
+      "color_count": 3,
+      "image_path": "page10_vchart6.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 7,
+      "source": "vector",
+      "page": 10,
+      "bbox": [
+        33.8,
+        543.0,
+        539.3,
+        638.3
+      ],
+      "path_count": 46,
+      "color_count": 3,
+      "image_path": "page10_vchart7.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 8,
+      "source": "vector",
+      "page": 11,
+      "bbox": [
+        35.3,
+        733.8,
+        540.7,
+        775.0
+      ],
+      "path_count": 20,
+      "color_count": 2,
+      "image_path": "page11_vchart8.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 9,
+      "source": "vector",
+      "page": 12,
+      "bbox": [
+        35.3,
+        242.1,
+        546.3,
+        306.5
+      ],
+      "path_count": 36,
+      "color_count": 3,
+      "image_path": "page12_vchart9.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 10,
+      "source": "vector",
+      "page": 12,
+      "bbox": [
+        35.3,
+        384.9,
+        540.7,
+        561.7
+      ],
+      "path_count": 106,
+      "color_count": 3,
+      "image_path": "page12_vchart10.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 11,
+      "source": "vector",
+      "page": 13,
+      "bbox": [
+        35.3,
+        163.7,
+        540.7,
+        218.4
+      ],
+      "path_count": 23,
+      "color_count": 2,
+      "image_path": "page13_vchart11.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 12,
+      "source": "vector",
+      "page": 14,
+      "bbox": [
+        33.8,
+        147.9,
+        539.1,
+        278.0
+      ],
+      "path_count": 150,
+      "color_count": 2,
+      "image_path": "page14_vchart12.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 13,
+      "source": "vector",
+      "page": 16,
+      "bbox": [
+        35.3,
+        599.9,
+        540.7,
+        722.4
+      ],
+      "path_count": 86,
+      "color_count": 3,
+      "image_path": "page16_vchart13.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 14,
+      "source": "vector",
+      "page": 17,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        698.6
+      ],
+      "path_count": 345,
+      "color_count": 3,
+      "image_path": "page17_vchart14.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 15,
+      "source": "vector",
+      "page": 19,
+      "bbox": [
+        35.3,
+        142.1,
+        540.7,
+        427.1
+      ],
+      "path_count": 202,
+      "color_count": 3,
+      "image_path": "page19_vchart15.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 16,
+      "source": "vector",
+      "page": 20,
+      "bbox": [
+        35.3,
+        126.7,
+        540.7,
+        344.1
+      ],
+      "path_count": 159,
+      "color_count": 3,
+      "image_path": "page20_vchart16.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 17,
+      "source": "vector",
+      "page": 21,
+      "bbox": [
+        35.3,
+        126.7,
+        540.7,
+        696.5
+      ],
+      "path_count": 373,
+      "color_count": 3,
+      "image_path": "page21_vchart17.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 18,
+      "source": "vector",
+      "page": 22,
+      "bbox": [
+        35.3,
+        126.7,
+        540.7,
+        574.4
+      ],
+      "path_count": 286,
+      "color_count": 3,
+      "image_path": "page22_vchart18.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 19,
+      "source": "vector",
+      "page": 23,
+      "bbox": [
+        33.8,
+        126.7,
+        539.1,
+        418.7
+      ],
+      "path_count": 424,
+      "color_count": 3,
+      "image_path": "page23_vchart19.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 20,
+      "source": "vector",
+      "page": 28,
+      "bbox": [
+        35.3,
+        478.8,
+        546.3,
+        604.9
+      ],
+      "path_count": 65,
+      "color_count": 2,
+      "image_path": "page28_vchart20.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 21,
+      "source": "vector",
+      "page": 29,
+      "bbox": [
+        36.0,
+        628.8,
+        559.4,
+        735.7
+      ],
+      "path_count": 133,
+      "color_count": 2,
+      "image_path": "page29_vchart21.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 22,
+      "source": "vector",
+      "page": 31,
+      "bbox": [
+        33.8,
+        465.3,
+        539.3,
+        687.6
+      ],
+      "path_count": 165,
+      "color_count": 3,
+      "image_path": "page31_vchart22.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 23,
+      "source": "vector",
+      "page": 32,
+      "bbox": [
+        33.8,
+        289.6,
+        539.3,
+        497.5
+      ],
+      "path_count": 156,
+      "color_count": 3,
+      "image_path": "page32_vchart23.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 24,
+      "source": "vector",
+      "page": 33,
+      "bbox": [
+        33.8,
+        276.8,
+        540.7,
+        636.5
+      ],
+      "path_count": 312,
+      "color_count": 3,
+      "image_path": "page33_vchart24.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 25,
+      "source": "vector",
+      "page": 34,
+      "bbox": [
+        33.8,
+        62.5,
+        560.9,
+        758.0
+      ],
+      "path_count": 448,
+      "color_count": 3,
+      "image_path": "page34_vchart25.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 26,
+      "source": "vector",
+      "page": 35,
+      "bbox": [
+        33.8,
+        62.5,
+        560.9,
+        305.5
+      ],
+      "path_count": 83,
+      "color_count": 3,
+      "image_path": "page35_vchart26.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 27,
+      "source": "vector",
+      "page": 35,
+      "bbox": [
+        35.3,
+        381.4,
+        540.5,
+        488.3
+      ],
+      "path_count": 209,
+      "color_count": 3,
+      "image_path": "page35_vchart27.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 28,
+      "source": "vector",
+      "page": 36,
+      "bbox": [
+        33.8,
+        126.7,
+        539.3,
+        276.3
+      ],
+      "path_count": 66,
+      "color_count": 3,
+      "image_path": "page36_vchart28.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 29,
+      "source": "vector",
+      "page": 37,
+      "bbox": [
+        35.3,
+        125.7,
+        540.7,
+        765.4
+      ],
+      "path_count": 320,
+      "color_count": 3,
+      "image_path": "page37_vchart29.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 30,
+      "source": "vector",
+      "page": 38,
+      "bbox": [
+        35.3,
+        183.7,
+        540.7,
+        279.0
+      ],
+      "path_count": 46,
+      "color_count": 3,
+      "image_path": "page38_vchart30.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 31,
+      "source": "vector",
+      "page": 38,
+      "bbox": [
+        35.3,
+        518.2,
+        540.7,
+        785.6
+      ],
+      "path_count": 289,
+      "color_count": 3,
+      "image_path": "page38_vchart31.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 32,
+      "source": "vector",
+      "page": 39,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        387.2
+      ],
+      "path_count": 290,
+      "color_count": 3,
+      "image_path": "page39_vchart32.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 33,
+      "source": "vector",
+      "page": 39,
+      "bbox": [
+        35.3,
+        447.3,
+        540.7,
+        542.6
+      ],
+      "path_count": 52,
+      "color_count": 3,
+      "image_path": "page39_vchart33.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 34,
+      "source": "vector",
+      "page": 39,
+      "bbox": [
+        35.3,
+        616.7,
+        540.7,
+        725.6
+      ],
+      "path_count": 51,
+      "color_count": 3,
+      "image_path": "page39_vchart34.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 35,
+      "source": "vector",
+      "page": 40,
+      "bbox": [
+        35.3,
+        181.7,
+        540.7,
+        222.9
+      ],
+      "path_count": 26,
+      "color_count": 3,
+      "image_path": "page40_vchart35.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 36,
+      "source": "vector",
+      "page": 40,
+      "bbox": [
+        35.3,
+        285.9,
+        540.6,
+        636.7
+      ],
+      "path_count": 229,
+      "color_count": 3,
+      "image_path": "page40_vchart36.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 37,
+      "source": "vector",
+      "page": 41,
+      "bbox": [
+        35.3,
+        491.7,
+        540.7,
+        560.0
+      ],
+      "path_count": 36,
+      "color_count": 3,
+      "image_path": "page41_vchart37.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 38,
+      "source": "vector",
+      "page": 41,
+      "bbox": [
+        36.0,
+        671.1,
+        535.7,
+        739.3
+      ],
+      "path_count": 36,
+      "color_count": 3,
+      "image_path": "page41_vchart38.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 39,
+      "source": "vector",
+      "page": 42,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        190.5
+      ],
+      "path_count": 42,
+      "color_count": 3,
+      "image_path": "page42_vchart39.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 40,
+      "source": "vector",
+      "page": 42,
+      "bbox": [
+        35.3,
+        258.7,
+        537.1,
+        340.4
+      ],
+      "path_count": 47,
+      "color_count": 3,
+      "image_path": "page42_vchart40.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 41,
+      "source": "vector",
+      "page": 42,
+      "bbox": [
+        35.3,
+        418.5,
+        535.4,
+        459.7
+      ],
+      "path_count": 20,
+      "color_count": 2,
+      "image_path": "page42_vchart41.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 42,
+      "source": "vector",
+      "page": 42,
+      "bbox": [
+        35.3,
+        523.8,
+        540.7,
+        727.5
+      ],
+      "path_count": 212,
+      "color_count": 3,
+      "image_path": "page42_vchart42.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 43,
+      "source": "vector",
+      "page": 43,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        315.5
+      ],
+      "path_count": 213,
+      "color_count": 3,
+      "image_path": "page43_vchart43.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 44,
+      "source": "vector",
+      "page": 43,
+      "bbox": [
+        35.3,
+        392.7,
+        538.3,
+        631.3
+      ],
+      "path_count": 360,
+      "color_count": 3,
+      "image_path": "page43_vchart44.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 45,
+      "source": "vector",
+      "page": 44,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        560.9
+      ],
+      "path_count": 434,
+      "color_count": 3,
+      "image_path": "page44_vchart45.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 46,
+      "source": "vector",
+      "page": 45,
+      "bbox": [
+        35.3,
+        125.7,
+        540.7,
+        234.6
+      ],
+      "path_count": 51,
+      "color_count": 3,
+      "image_path": "page45_vchart46.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 47,
+      "source": "vector",
+      "page": 46,
+      "bbox": [
+        35.3,
+        523.8,
+        540.5,
+        564.9
+      ],
+      "path_count": 26,
+      "color_count": 3,
+      "image_path": "page46_vchart47.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 48,
+      "source": "vector",
+      "page": 46,
+      "bbox": [
+        35.3,
+        690.9,
+        540.6,
+        718.5
+      ],
+      "path_count": 27,
+      "color_count": 2,
+      "image_path": "page46_vchart48.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 49,
+      "source": "vector",
+      "page": 47,
+      "bbox": [
+        35.3,
+        163.7,
+        540.7,
+        429.7
+      ],
+      "path_count": 102,
+      "color_count": 3,
+      "image_path": "page47_vchart49.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 50,
+      "source": "vector",
+      "page": 47,
+      "bbox": [
+        35.3,
+        520.6,
+        540.7,
+        769.4
+      ],
+      "path_count": 116,
+      "color_count": 3,
+      "image_path": "page47_vchart50.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 51,
+      "source": "vector",
+      "page": 48,
+      "bbox": [
+        35.3,
+        191.7,
+        540.7,
+        357.8
+      ],
+      "path_count": 73,
+      "color_count": 3,
+      "image_path": "page48_vchart51.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 52,
+      "source": "vector",
+      "page": 48,
+      "bbox": [
+        35.3,
+        493.9,
+        540.7,
+        778.9
+      ],
+      "path_count": 128,
+      "color_count": 3,
+      "image_path": "page48_vchart52.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 53,
+      "source": "vector",
+      "page": 49,
+      "bbox": [
+        35.3,
+        323.5,
+        540.7,
+        596.4
+      ],
+      "path_count": 118,
+      "color_count": 3,
+      "image_path": "page49_vchart53.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 54,
+      "source": "vector",
+      "page": 50,
+      "bbox": [
+        35.3,
+        279.0,
+        540.5,
+        436.3
+      ],
+      "path_count": 222,
+      "color_count": 3,
+      "image_path": "page50_vchart54.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 55,
+      "source": "vector",
+      "page": 50,
+      "bbox": [
+        35.3,
+        574.3,
+        540.6,
+        683.1
+      ],
+      "path_count": 89,
+      "color_count": 3,
+      "image_path": "page50_vchart55.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 56,
+      "source": "vector",
+      "page": 53,
+      "bbox": [
+        35.3,
+        560.7,
+        540.7,
+        737.5
+      ],
+      "path_count": 76,
+      "color_count": 3,
+      "image_path": "page53_vchart56.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 57,
+      "source": "vector",
+      "page": 54,
+      "bbox": [
+        35.3,
+        147.9,
+        540.7,
+        285.6
+      ],
+      "path_count": 159,
+      "color_count": 3,
+      "image_path": "page54_vchart57.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 58,
+      "source": "vector",
+      "page": 54,
+      "bbox": [
+        35.3,
+        374.8,
+        540.7,
+        512.6
+      ],
+      "path_count": 159,
+      "color_count": 3,
+      "image_path": "page54_vchart58.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 59,
+      "source": "vector",
+      "page": 54,
+      "bbox": [
+        35.3,
+        650.6,
+        540.7,
+        691.8
+      ],
+      "path_count": 26,
+      "color_count": 3,
+      "image_path": "page54_vchart59.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 60,
+      "source": "vector",
+      "page": 56,
+      "bbox": [
+        35.3,
+        463.8,
+        540.7,
+        694.7
+      ],
+      "path_count": 96,
+      "color_count": 3,
+      "image_path": "page56_vchart60.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 61,
+      "source": "vector",
+      "page": 57,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        392.3
+      ],
+      "path_count": 140,
+      "color_count": 3,
+      "image_path": "page57_vchart61.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 62,
+      "source": "vector",
+      "page": 57,
+      "bbox": [
+        35.3,
+        495.4,
+        540.7,
+        590.9
+      ],
+      "path_count": 46,
+      "color_count": 3,
+      "image_path": "page57_vchart62.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 63,
+      "source": "vector",
+      "page": 58,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        576.2
+      ],
+      "path_count": 509,
+      "color_count": 3,
+      "image_path": "page58_vchart63.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 64,
+      "source": "vector",
+      "page": 59,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        576.2
+      ],
+      "path_count": 509,
+      "color_count": 3,
+      "image_path": "page59_vchart64.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 65,
+      "source": "vector",
+      "page": 59,
+      "bbox": [
+        35.3,
+        644.3,
+        540.7,
+        773.9
+      ],
+      "path_count": 51,
+      "color_count": 3,
+      "image_path": "page59_vchart65.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 66,
+      "source": "vector",
+      "page": 60,
+      "bbox": [
+        35.3,
+        518.8,
+        540.6,
+        709.1
+      ],
+      "path_count": 165,
+      "color_count": 3,
+      "image_path": "page60_vchart66.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 67,
+      "source": "vector",
+      "page": 61,
+      "bbox": [
+        33.8,
+        62.5,
+        560.9,
+        428.3
+      ],
+      "path_count": 198,
+      "color_count": 3,
+      "image_path": "page61_vchart67.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 68,
+      "source": "vector",
+      "page": 61,
+      "bbox": [
+        33.8,
+        531.3,
+        539.3,
+        572.5
+      ],
+      "path_count": 20,
+      "color_count": 2,
+      "image_path": "page61_vchart68.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 69,
+      "source": "vector",
+      "page": 62,
+      "bbox": [
+        35.3,
+        160.7,
+        540.7,
+        357.4
+      ],
+      "path_count": 70,
+      "color_count": 2,
+      "image_path": "page62_vchart69.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 70,
+      "source": "vector",
+      "page": 63,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        533.1
+      ],
+      "path_count": 587,
+      "color_count": 3,
+      "image_path": "page63_vchart70.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 71,
+      "source": "vector",
+      "page": 64,
+      "bbox": [
+        35.3,
+        139.8,
+        539.4,
+        228.6
+      ],
+      "path_count": 66,
+      "color_count": 2,
+      "image_path": "page64_vchart71.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 72,
+      "source": "vector",
+      "page": 65,
+      "bbox": [
+        35.3,
+        597.1,
+        539.4,
+        715.9
+      ],
+      "path_count": 71,
+      "color_count": 2,
+      "image_path": "page65_vchart72.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 73,
+      "source": "vector",
+      "page": 66,
+      "bbox": [
+        35.3,
+        156.7,
+        560.5,
+        474.5
+      ],
+      "path_count": 305,
+      "color_count": 5,
+      "image_path": "page66_vchart73.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 74,
+      "source": "vector",
+      "page": 67,
+      "bbox": [
+        35.3,
+        202.0,
+        546.3,
+        347.1
+      ],
+      "path_count": 101,
+      "color_count": 4,
+      "image_path": "page67_vchart74.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 75,
+      "source": "vector",
+      "page": 67,
+      "bbox": [
+        35.3,
+        468.2,
+        546.3,
+        699.5
+      ],
+      "path_count": 338,
+      "color_count": 3,
+      "image_path": "page67_vchart75.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 76,
+      "source": "vector",
+      "page": 68,
+      "bbox": [
+        35.3,
+        212.1,
+        545.3,
+        424.9
+      ],
+      "path_count": 87,
+      "color_count": 3,
+      "image_path": "page68_vchart76.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 77,
+      "source": "vector",
+      "page": 69,
+      "bbox": [
+        35.3,
+        148.8,
+        540.6,
+        613.1
+      ],
+      "path_count": 615,
+      "color_count": 3,
+      "image_path": "page69_vchart77.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 78,
+      "source": "vector",
+      "page": 70,
+      "bbox": [
+        34.6,
+        62.5,
+        560.9,
+        561.1
+      ],
+      "path_count": 616,
+      "color_count": 3,
+      "image_path": "page70_vchart78.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 79,
+      "source": "vector",
+      "page": 71,
+      "bbox": [
+        35.3,
+        333.2,
+        520.7,
+        763.8
+      ],
+      "path_count": 329,
+      "color_count": 3,
+      "image_path": "page71_vchart79.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 80,
+      "source": "vector",
+      "page": 82,
+      "bbox": [
+        35.3,
+        134.7,
+        562.1,
+        297.8
+      ],
+      "path_count": 179,
+      "color_count": 3,
+      "image_path": "page82_vchart80.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 81,
+      "source": "vector",
+      "page": 83,
+      "bbox": [
+        35.3,
+        128.7,
+        562.1,
+        576.1
+      ],
+      "path_count": 446,
+      "color_count": 4,
+      "image_path": "page83_vchart81.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 82,
+      "source": "vector",
+      "page": 85,
+      "bbox": [
+        35.3,
+        194.2,
+        562.0,
+        703.8
+      ],
+      "path_count": 190,
+      "color_count": 2,
+      "image_path": "page85_vchart82.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 83,
+      "source": "vector",
+      "page": 86,
+      "bbox": [
+        34.6,
+        53.4,
+        562.0,
+        589.5
+      ],
+      "path_count": 191,
+      "color_count": 2,
+      "image_path": "page86_vchart83.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 84,
+      "source": "vector",
+      "page": 87,
+      "bbox": [
+        34.6,
+        53.4,
+        560.9,
+        476.0
+      ],
+      "path_count": 663,
+      "color_count": 3,
+      "image_path": "page87_vchart84.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 85,
+      "source": "vector",
+      "page": 88,
+      "bbox": [
+        35.3,
+        136.6,
+        559.4,
+        311.3
+      ],
+      "path_count": 237,
+      "color_count": 4,
+      "image_path": "page88_vchart85.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    },
+    {
+      "index": 86,
+      "source": "vector",
+      "page": 92,
+      "bbox": [
+        35.3,
+        125.3,
+        563.4,
+        234.4
+      ],
+      "path_count": 57,
+      "color_count": 3,
+      "image_path": "page92_vchart86.png",
+      "needs_vision_analysis": true,
+      "vision_result": null
+    }
+  ],
+  "skipped": false
+}
